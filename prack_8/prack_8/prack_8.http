@@ -1,0 +1,6 @@
+@prack_8_HostAddress = http://localhost:5057
+
+GET {{prack_8_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
